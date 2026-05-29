@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+        <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <tittle>Navigation Bar</tittle>
+<head>
+   <style>
+
+        nav{
+            display: flex;
+            justify-content: space-around;
+            background-color: black;
+            padding: 15px;
+        }
+
+        a{
+            color: white;
+            text-decoration: none;
+            font-size: 20px;
+        }
+
+    </style>
+</head>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+
+
+</head>
+
+    
+</body>
+</html>
